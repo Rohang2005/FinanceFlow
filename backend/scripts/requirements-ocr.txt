@@ -1,0 +1,19 @@
+# Optional receipt pipeline: PaddleOCR (full page) + TrOCR (handwritten line crops only).
+# Install in a venv, then set RECEIPT_OCR_BACKEND=paddle_trocr in backend .env
+#
+#   cd backend
+#   py -3 -m venv .venv-ocr
+#   .venv-ocr\Scripts\activate   # Windows
+#   pip install -r scripts/requirements-ocr.txt
+#
+# CPU PyTorch (adjust for your platform if needed):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+paddlepaddle>=2.5,<3
+paddleocr>=2.7,<3
+torch>=2.0
+torchvision
+transformers>=4.36
+Pillow>=10
+opencv-python-headless>=4.8
+numpy>=1.24
